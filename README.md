@@ -80,17 +80,17 @@ DJ Floyd is a **multi-page event services website** designed to convert visitors
 
 <div align="center">
 
-| Homepage Hero | Team & Equipment | Quote Form |
+| Homepage Hero | About | Quote Form |
 |:---:|:---:|:---:|
-| ![Hero](assets/screenshots/djfloyd-desktop-light-home.webp) | ![Team](assets/screenshots/djfloyd-desktop-light-music.webp) | ![Quote](assets/screenshots/djfloyd-desktop-light-events.webp) |
+| ![Homepage hero](assets/screenshots/djfloyd-home.webp) | ![About section](assets/screenshots/djfloyd-about.webp) | ![Quote form](assets/screenshots/djfloyd-quote.webp) |
 
-| Reviews (Google API) | FAQ Accordion | Mobile Nav |
+| Reviews (Google) | FAQ | Contact |
 |:---:|:---:|:---:|
-| ![Reviews](assets/screenshots/djfloyd-home-desktop.png) | ![FAQ](assets/screenshots/djfloyd-about-desktop.png) | ![Mobile](assets/screenshots/djfloyd-mobile-light-home.webp) |
+| ![Google reviews](assets/screenshots/djfloyd-reviews.webp) | ![FAQ accordion](assets/screenshots/djfloyd-faq.webp) | ![Contact section](assets/screenshots/djfloyd-contact.webp) |
 
-| Media Gallery | Contact Bar | Legal Page |
+| Media Gallery | Mobile Home | Mobile Menu |
 |:---:|:---:|:---:|
-| ![Media](assets/screenshots/djfloyd-events-desktop.png) | ![Contact](assets/screenshots/djfloyd-desktop-light-contact.webp) | ![Legal](assets/screenshots/djfloyd-music-desktop.png) |
+| ![Media gallery](assets/screenshots/djfloyd-media.webp) | ![Mobile home](assets/screenshots/djfloyd-mobile-home.webp) | ![Mobile menu](assets/screenshots/djfloyd-mobile-menu.webp) |
 
 *Real application screenshots captured from [djfloyd.vercel.app](https://djfloyd.vercel.app/)*
 
